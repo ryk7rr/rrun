@@ -1,0 +1,7 @@
+[package]
+name = "rrun"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+termion = "4.0.0"
